@@ -1,0 +1,3 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/itzmeJ56L/The-Ui-Data-/refs/heads/main/The%20UI%20%26%20Data"))()
+task.wait(0.5)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/itzmeJ56L/The-Engine-Loop/refs/heads/main/The%20Engine%20Loop"))()
